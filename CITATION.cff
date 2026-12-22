@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this monograph, formal Lean 4.36.0 Init-core proofs, SMT-LIB 2.6 obligations, or zero-float verification archive, please cite it using the metadata below."
+title: "The Grand Riemann Hypothesis Frontier: Exact Normal-Closure Mixed-Signature Descent, Higher Simple Artin Groups, Universal Effective GL(2) No-Siegel-Zero Closure, and Q240 GL(3)/GL(4) Hyperbolicity"
+authors:
+  - family-names: "Foss"
+    given-names: "David Tom"
+    affiliation: "Wirkung Inc."
+    email: "contact@wirku.ng"
+doi: "10.5281/zenodo.25540843"
+repository-code: "https://github.com/wirkung-research/grand-rh"
+url: "https://wirku.ng"
+license: "LicenseRef-PolyForm-NC-1.0.0-NoClaude"
+date-released: "2026-12-22"
+version: "1.0.0"
+keywords:
+  - grand-riemann-hypothesis
+  - artin-l-functions
+  - psl2-f7
+  - sl2-f7
+  - a6
+  - agl3-f2
+  - mixed-signature-galois-descent
+  - automorphic-l-functions
+  - hoffstein-ramakrishnan
+  - jensen-polynomials
+  - lean4
+  - smt-lib2

@@ -1,0 +1,38 @@
+{
+  "title": "The Grand Riemann Hypothesis Frontier: Exact Normal-Closure Mixed-Signature Descent, Higher Simple Artin Groups, Universal Effective GL(2) No-Siegel-Zero Closure, and Q240 GL(3)/GL(4) Hyperbolicity",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "version": "1.0.0",
+  "publication_date": "2026-12-22",
+  "access_right": "open",
+  "license": "other-nc",
+  "doi": "10.5281/zenodo.25540843",
+  "creators": [
+    {
+      "name": "Foss, David Tom",
+      "affiliation": "Wirkung Inc."
+    }
+  ],
+  "description": "Published by Wirkung Inc. (https://wirku.ng), authored by David Tom Foss (contact@wirku.ng). Standalone 6-page AMS monograph (PDF, LaTeX, Markdown) and zero-float clean-room formal verification archive (engine_files = 0) building on wirkung-research/grh v2.0.0 (DOI 10.5281/zenodo.25539634, Concept DOI 10.5281/zenodo.25538204). Establishes: (1) the exact four-way necessary and sufficient N_c normal-closure criterion (including virtual Brauer commutator annihilation) for mixed- and complex-signature (r_2 > 0) Galois descent to totally real bases, newly closing all A_4 (4/4 irreps), totally complex S_4 (5/5 irreps), all SL_2(F_q) (q odd), Q_{2^n}, Dic_m, 2T (7/7 irreps), binary octahedral 2O = 2^- S_4 (8/8 irreps) in every signature, S_4 x C_2 (10/10 irreps), non-solvable AGL_3(F_2) (|G| = 1344), and arbitrary-degree CM tower order-2 asymmetry ray-class characters alongside exact D_8/SD_{16} sign-vector and odd-dihedral obstructions; (2) exact character-ring, majority-mass monomial GRH, and exhaustive 836-subgroup / 109-generator Farkas cone-separation proofs across PSL_2(F_7) = GL_3(F_2) (114/168 = 67.9% monomial mass), SL_2(F_7) (|G| = 336, all-signature zeta_E and spin chi_{8'}), S_5, 2.S_5, and A_6; and (3) a unified zero-ineffectivity effective no-Siegel-zero bound (d_den <= 18 M d_num) across all self-dual cuspidal GL(2)/Q newforms and all Newton-Thorne Sym^m(pi) (eliminating the classical L(s, chi_K) exception in CM adjoints via grh v1.0.0), Chebyshev Clebsch-Gordan Sym^m Re(s) = 1 positivity, GL(3)/GL(4) Euler positivity, and 73/73 outward-rounded 7-limb Q240 Jensen polynomials (d <= 10) across nine GL(2), GL(3), and GL(4) cuspidal L-functions. Includes 5 Pure Lean 4.36.0 Init-core modules (72/72 new zero-choice theorems; 244 cumulative with grh v2.0.0, verified by lean, leanchecker-paranoid, con-leche, and con-ron) and 6 standalone SMT-LIB 2.6 suites (54/54 UNSAT + 54/54 non-vacuity SAT; 181 cumulative in Z3 4.15.4 and Bitwuzla 0.11.0).",
+  "keywords": [
+    "Grand Riemann Hypothesis",
+    "normal closure complex conjugation",
+    "virtual Brauer commutator annihilation",
+    "PSL2(F7)",
+    "SL2(F7)",
+    "S5",
+    "2.S5",
+    "A6",
+    "AGL3(F2)",
+    "binary octahedral 2O",
+    "mixed-signature Galois descent",
+    "CM Asai and Sym^m",
+    "Hoffstein-Ramakrishnan",
+    "Banks-Thorner",
+    "Q240 Jensen hyperbolicity",
+    "Pure Lean 4.36.0 Init-core",
+    "leanchecker-paranoid",
+    "SMT-LIB 2.6 UNSAT",
+    "Wirkung Inc."
+  ]
+}

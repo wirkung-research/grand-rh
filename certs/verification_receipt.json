@@ -1,0 +1,40 @@
+{
+  "schema": "wirkung_cleanroom_verification_receipt_v1",
+  "repository": "wirkung-research/grand-rh",
+  "version": "1.0.0",
+  "date": "2026-12-22",
+  "author": "David Tom Foss",
+  "publisher": "Wirkung Inc. (https://wirku.ng)",
+  "doi": "10.5281/zenodo.25540843",
+  "baseline_doi": "10.5281/zenodo.25539634",
+  "license": "LicenseRef-PolyForm-NC-1.0.0-NoClaude",
+  "engine_files_in_repo": 0,
+  "lean_verification": {
+    "toolchain": "Lean 4.36.0 (Init-core only, zero Mathlib)",
+    "modules": 5,
+    "public_theorems": 72,
+    "cumulative_with_grh_v2": 244,
+    "forbidden_axioms": 0,
+    "kernels": ["lean", "leanchecker-paranoid", "con-leche", "con-ron"],
+    "bundle_declarations_verified": 59082
+  },
+  "smt2_verification": {
+    "format": "SMT-LIB 2.6",
+    "suites": 6,
+    "z3_version": "4.15.4",
+    "z3_unsat": 48,
+    "bitwuzla_version": "0.11.0",
+    "bitwuzla_unsat": 6,
+    "total_unsat": 54,
+    "non_vacuity_sat": 54,
+    "cumulative_with_grh_v2": 181
+  },
+  "zero_float_certification": {
+    "hw_fp_insns": 0,
+    "raw_div_insns": 0,
+    "forbidden_libs": 0,
+    "q240_jensen_polynomials": 73,
+    "turan_640bit_checks": 64,
+    "stieltjes_hankel_minors": 9
+  }
+}

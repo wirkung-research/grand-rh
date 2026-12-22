@@ -1,0 +1,120 @@
+{
+  "repository": "wirkung-research/grand-rh",
+  "version": "1.0.0",
+  "license": "LicenseRef-PolyForm-NC-1.0.0-NoClaude",
+  "engine_files": 0,
+  "file_count": 22,
+  "merkle_root": "9a31eba378ba388c7ef6f4829df8b59d2327acff5ddf45d70663c309d2581d2d",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 123,
+      "sha256": "09056dfe1677f9c0f3cf89c9bc8e8d7d44dae0b82e1e5cd8eea20c52e0f37475"
+    },
+    {
+      "path": ".zenodo.json",
+      "bytes": 3025,
+      "sha256": "a39e3229a8eb24e3d0c940e5cbe08d1cc7f1b605b1d34a139ee030bd8dee9d60"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 980,
+      "sha256": "497717ae056d4d14ee4b9bbbbb1773ba1dcd58388561ce62517a1ed806eb0387"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 8756,
+      "sha256": "4e0be8e9b1bbe269ff8a48aa6b529977de8c5574ed189252cd24197822c2a313"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7746,
+      "sha256": "a3d2e4a9379e095039b40e3d7ff29147fd549886b28138ce0ee5cfaaa0846249"
+    },
+    {
+      "path": "certs/verification_receipt.json",
+      "bytes": 1184,
+      "sha256": "5a1a53099a68966a37e1558532128c40fca673124a6df8b51d012389f74f47ad"
+    },
+    {
+      "path": "paper/WIRKUNG_GRAND_RH_FRONTIER_2026.md",
+      "bytes": 15683,
+      "sha256": "7aa8359a6f5f202d6fb0b18df2039f0cb734375d59c0d5fad259b7752f998f4f"
+    },
+    {
+      "path": "paper/Wirkung_Grand_RH_Frontier_2026.pdf",
+      "bytes": 587082,
+      "sha256": "e03e4ea66ce2d4e4d075b6abda0d9646d3e09a1b88b46c9bf9971e7aa5d6cb3e"
+    },
+    {
+      "path": "paper/Wirkung_Grand_RH_Frontier_2026.tex",
+      "bytes": 31783,
+      "sha256": "f8676f3228b1d8af0705751506b46b32756a7400a69b84708dd5c348ff04771b"
+    },
+    {
+      "path": "proofs/GrhV3CmAsaiSymPowerCore.lean",
+      "bytes": 35365,
+      "sha256": "c1908b5fbee0fd61e54c0882599eed0124bed9333ab44bd841a992d51f856bfe"
+    },
+    {
+      "path": "proofs/GrhV3GlnSymmPowerSiegelCore.lean",
+      "bytes": 37875,
+      "sha256": "75d134c092f2597aea8c68548e3af4c8fec2a4d27eee8a759ec3b511f5b34d52"
+    },
+    {
+      "path": "proofs/GrhV3HigherArtinPsl27S5A6Core.lean",
+      "bytes": 57708,
+      "sha256": "508f684b3c6796b539959035dc6302a3d1c139dc45385167186e2a920cd5d08d"
+    },
+    {
+      "path": "proofs/GrhV3MasterSynthesisCore.lean",
+      "bytes": 21247,
+      "sha256": "6b21c2ead0130844101a45ecfbf0000e6ec730c3700d1f5eb2f1a84061b8facf"
+    },
+    {
+      "path": "proofs/GrhV3MixedSignatureNormalClosureCore.lean",
+      "bytes": 60863,
+      "sha256": "55245c74866bf10fa12f6b271b5046ce65c97f23a7e4f79430457db372c0e61d"
+    },
+    {
+      "path": "proofs/lean-toolchain",
+      "bytes": 25,
+      "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+    },
+    {
+      "path": "smt2/grh_v3_cm_asai_sympower_z3.smt2",
+      "bytes": 6791,
+      "sha256": "6a165aade4f70e98b988f9817448dcb965e299bcb01c3e8d07674674e8799ed4"
+    },
+    {
+      "path": "smt2/grh_v3_gln_symm_siegel_z3.smt2",
+      "bytes": 5950,
+      "sha256": "7e6780e059cc591d0109e32060ddf7e89ede91b99c5c346d3ec4361b80f5a2a8"
+    },
+    {
+      "path": "smt2/grh_v3_higher_artin_psl27_s5_a6_z3.smt2",
+      "bytes": 8506,
+      "sha256": "35d533a095042bf8472da4663fd010490a81a2bcbebd2155bb6cae3b44b4a347"
+    },
+    {
+      "path": "smt2/grh_v3_master_synthesis_z3.smt2",
+      "bytes": 5202,
+      "sha256": "6de2bb87c68b6bfec9857a673151e56e8202a03d18a504ed2c43611027b74c05"
+    },
+    {
+      "path": "smt2/grh_v3_mixed_normal_closure_z3.smt2",
+      "bytes": 8084,
+      "sha256": "b967fe0fd6c3c417545f1bb3447114eb47b45f9473e141fc79ba59a8b78111fa"
+    },
+    {
+      "path": "smt2/grh_v3_q256_bitvec_bwz.smt2",
+      "bytes": 4780,
+      "sha256": "244b664309e23aaa2434c3b6551c15ce6126e794af169ab41269d6d609d25cdb"
+    },
+    {
+      "path": "verify_all.sh",
+      "bytes": 5590,
+      "sha256": "cbc711ea33bbaf8472eebaa134007e6cf0e7b83c4e3f3f5dc37a15c66a6ea51a"
+    }
+  ]
+}
